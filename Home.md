@@ -1,1 +1,1 @@
-Welcome to the mixpost wiki!
+You can find the full documentation [here](https://inovector.notion.site/Mixpost-Docs-Guides-8eeb17dc71564160b4dedc8d26df8a4f).
